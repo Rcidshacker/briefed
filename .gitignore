@@ -1,0 +1,119 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Expo
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Local env files
+.env
+.env*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+logs/
+*.log
+
+# Build artifacts
+android/
+ios/
+build/
+.out/
+
+# Credentials & Secrets
+credentials.json
+*.keystore
+*.pem
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# WatermelonDB generated
+src/db/generated/
+
+# Native builds
+*.apk
+*.ipa
+*.aab
+
+# Sentry
+.sentryclirc
+
+# Debug files
+lib/*/node_modules
+npm-shrinkwrap.json
+
+# Bundle files
+*.jsbundle
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Yarn
+.yarn-integrity
+
+# Expo Updates
+expo-updates-linux/
+expo-updates-macos/
+expo-updates-windows/

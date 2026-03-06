@@ -1,0 +1,172 @@
+/**
+ * Briefed - Global Styles
+ *
+ * Tailwind CSS / NativeWind global stylesheet.
+ * Import this in your app/_layout.tsx file.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+@layer base {
+  /* Ensure text is readable */
+  body {
+    @apply text-text-primary;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  /* Button variants */
+  .btn-primary {
+    @apply bg-brand-500 text-white px-4 py-3 rounded-lg font-medium;
+    @apply active:bg-brand-600;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-secondary text-text-primary px-4 py-3 rounded-lg font-medium;
+    @apply border border-border;
+    @apply active:bg-surface-tertiary;
+  }
+
+  .btn-danger {
+    @apply bg-priority-high text-white px-4 py-3 rounded-lg font-medium;
+    @apply active:opacity-80;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-white rounded-xl p-4 shadow-soft;
+  }
+
+  .card-bordered {
+    @apply bg-white rounded-xl p-4 border border-border;
+  }
+
+  /* Input styles */
+  .input {
+    @apply bg-surface-secondary border border-border rounded-lg px-4 py-3;
+    @apply text-text-primary placeholder:text-text-tertiary;
+    @apply focus:border-brand-500 focus:ring-1 focus:ring-brand-500;
+  }
+
+  /* Badge styles */
+  .badge {
+    @apply px-2 py-1 rounded-full text-xs font-medium;
+  }
+
+  .badge-high {
+    @apply bg-priority-highBg text-priority-high border border-priority-highBorder;
+  }
+
+  .badge-medium {
+    @apply bg-priority-mediumBg text-priority-medium border border-priority-mediumBorder;
+  }
+
+  .badge-low {
+    @apply bg-priority-lowBg text-priority-low border border-priority-lowBorder;
+  }
+
+  /* Status badge styles */
+  .status-active {
+    @apply bg-green-100 text-green-800;
+  }
+
+  .status-rate-limited {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+
+  .status-error {
+    @apply bg-red-100 text-red-800;
+  }
+
+  /* Progress bar */
+  .progress-bar {
+    @apply h-1 bg-border rounded-full overflow-hidden;
+  }
+
+  .progress-bar-fill {
+    @apply h-full bg-brand-500 transition-all duration-300;
+  }
+}
+
+/* Utility classes */
+@layer utilities {
+  /* Safe area padding utilities */
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .safe-left {
+    padding-left: env(safe-area-inset-left);
+  }
+
+  .safe-right {
+    padding-right: env(safe-area-inset-right);
+  }
+
+  /* Animation utilities */
+  .animate-fade-in {
+    animation: fadeIn 0.2s ease-in-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.2s ease-out;
+  }
+
+  /* Recording pulse animation */
+  .recording-pulse {
+    animation: pulse 1.5s ease-in-out infinite;
+  }
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
