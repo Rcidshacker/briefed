@@ -15,15 +15,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   slug: 'briefed',
   version: '1.0.0',
   orientation: 'portrait',
-  icon: './assets/icon.png',
   scheme: 'briefed',
   userInterfaceStyle: 'automatic',
   newArchEnabled: true,
-  splash: {
-    image: './assets/splash.png',
-    resizeMode: 'contain',
-    backgroundColor: '#1A56DB',
-  },
   assetBundlePatterns: ['**/*'],
   ios: {
     supportsTablet: true,
@@ -35,17 +29,12 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     },
   },
   android: {
-    adaptiveIcon: {
-      foregroundImage: './assets/adaptive-icon.png',
-      backgroundColor: '#1A56DB',
-    },
     package: 'com.briefed.app',
     permissions: ['android.permission.RECORD_AUDIO'],
   },
   web: {
     bundler: 'metro',
     output: 'single',
-    favicon: './assets/favicon.png',
   },
   plugins: [
     'expo-router',
@@ -64,6 +53,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
           'Briefed uses Face ID to protect your API keys in the Key Vault.',
       },
     ],
+    '@sentry/react-native',
   ],
   experiments: {
     typedRoutes: true,
